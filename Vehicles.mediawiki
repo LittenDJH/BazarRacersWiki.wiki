@@ -1,0 +1,17 @@
+Vehicles in _Bazar Racers_ are controllable actors, and are a part of the core functionality of the game.
+
+==List of Vehicles==
+
+{| class="wikitable"
+|+ Table Title
+|-
+! Name
+! Codename
+! Rank
+! Description
+! Obtained by…
+! Release
+|-
+| Row 1
+|
+|}
