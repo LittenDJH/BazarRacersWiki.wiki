@@ -1,4 +1,0 @@
-<div style="width: 100%; text-align: center; background-color: #f1f1f1; padding: 20px;">
-  <strong><em>Welcome to the BAZAR RACERS Wiki</em></strong>
-</div>
-
